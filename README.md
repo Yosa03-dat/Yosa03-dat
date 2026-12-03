@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Yoosuf&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Software%20Engineering&descSize=18&descAlignY=60&animation=fadeIn" alt="header banner" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Yoosuf;BSc+(Hons)+Student+%40+Sabaragamuwa+University+of+Sri+Lanka;I+turn+data+into+models+and+models+into+products;Fine-tuning+transformers+%26+building+ML+pipelines;Open+to+internships+%26+collaborations+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Yoosuf;BSc+(Hons)+Student+%40+Sabaragamuwa+University+of+Sri+Lanka;I+turn+data+into+models+and+models+into+products;Fine-tuning+transformers+%26+building+ML+pipelines;Open+to+internships+%26+collaborations+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -16,9 +16,9 @@
 <br/><br/>
 
 <a href="https://yosa03-dat.github.io/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="portfolio"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
-<a href="https://www.kaggle.com/YOUR-KAGGLE"><img src="https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="kaggle"/></a>
+<a href="https://www.linkedin.com/in/mohomed-yoosuf/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
+<a href="mailto:mohomedyoosuf2003@gmail.com.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
+<a href="https://www.kaggle.com/mohomedyoosuf"><img src="https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="kaggle"/></a>
 
 </div>
 
@@ -185,8 +185,8 @@ class Yoosuf:
 I'm always happy to chat about **machine learning, data, and software projects**.
 
 <a href="https://yosa03-dat.github.io/Portfolio"><img src="https://img.shields.io/badge/-Portfolio-0e75b6?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/mohomed-yoosuf/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:https://www.kaggle.com/mohomedyoosuf"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
